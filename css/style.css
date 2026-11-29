@@ -27,6 +27,12 @@ a {
   transition: text-underline-offset 150ms ease;
 }
 
+nav a,
+address a {
+  display: inline-block;
+  min-block-size: 1.5rem;
+}
+
 a:hover {
   text-underline-offset: 0.3em;
 }
