@@ -1,3 +1,9 @@
+# Osobní stránka
+
+Osobní stránka Štěpána Jakubce představuje jeho zájmy, dovednosti a kontakt. Rozložení a barvy se přizpůsobují šířce displeje a nastavení přístupnosti.
+
+[Otevřít nasazenou stránku](https://itzsteeeve.github.io/osobni-stranka/)
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
