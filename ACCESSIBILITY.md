@@ -39,7 +39,7 @@ V Edge prošlo také přiblížení na 200 % a 400 % a zkouška rozestupů textu
 
 | Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
 | --- | --- | --- | --- | --- |
-| 1.1.1 | Non-text Content | A | Splněno | Tři tematické obrázky mají výstižný alt. Dekorativní zátiší má prázdný alt. |
+| 1.1.1 | Non-text Content | A | Splněno | Portrét a tři tematické obrázky mají výstižný alternativní text. |
 | 1.2.1 | Audio-only and Video-only (Prerecorded) | A | Nevztahuje se | Stránka nemá zvukové ani obrazové záznamy. |
 | 1.2.2 | Captions (Prerecorded) | A | Nevztahuje se | Stránka nemá předtočené video se zvukem. |
 | 1.2.3 | Audio Description or Media Alternative (Prerecorded) | A | Nevztahuje se | Stránka nemá předtočená synchronizovaná média. |
