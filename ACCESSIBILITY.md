@@ -4,12 +4,12 @@
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse 13.6.0 (Accessibility) | 100/100 | 100/100 |
-| WAVE 3.3.4.0 | 0 Errors, 0 Contrast Errors, 0 Alerts | 0 Errors, 0 Contrast Errors, 0 Alerts |
+| Lighthouse (Accessibility) | 100/100 | 100/100 |
+| WAVE | 0 Errors, 0 Contrast Errors, 0 Alerts | 0 Errors, 0 Contrast Errors, 0 Alerts |
 | W3C Nu HTML Checker | 0 chyb a varování | 0 chyb a varování |
 | Test klávesnicí v Edge | Tab a přeskočení fungovaly. Odkazy na sekce ponechaly fokus na body a zobrazený odkaz pro přeskočení překryl část nadpisu. | Tab, Shift+Tab a Enter fungují. Fokus je vidět a aktivace přesune fokus na cíl. Odkaz pro přeskočení se zobrazí nad nadpisem. |
 
-V Edge prošlo také přiblížení na 200 % a 400 % a zkouška rozestupů textu při šířce 320 CSS px. Strom přístupnosti Edge obsahuje hlavní nadpis, text úvodu, pojmenovanou tabulku i záhlaví řádků a sloupců. Samostatný poslech úvodu a tabulky v systémové čtečce zůstal nedokončený.
+V Edge prošlo přiblížení na 200 % a 400 % i test rozestupů textu při šířce 320 CSS px. Poslech ve čtečce zůstal nedokončený.
 
 ## Nalezené problémy a jejich opravy
 

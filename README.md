@@ -1,6 +1,6 @@
 # Osobní stránka
 
-Osobní stránka Štěpána Jakubce představuje jeho zájmy, dovednosti a kontakt. Rozložení a barvy se přizpůsobují šířce displeje a nastavení přístupnosti.
+Osobní stránka s představením, projekty a dovednostmi.
 
 [Otevřít nasazenou stránku](https://itzsteeeve.github.io/osobni-stranka/)
 
@@ -8,9 +8,9 @@ Osobní stránka Štěpána Jakubce představuje jeho zájmy, dovednosti a konta
 
 | Pravidlo | Co se mění a proč |
 | --- | --- |
-| `min-width` | Při 40 em se navigace řadí vedle sebe a od 60 a 80 em přibývají sloupce projektů, aby se využil prostor na širší obrazovce. |
-| `prefers-color-scheme: dark` | Tmavá paleta se použije podle nastavení systému a zachová čitelnost textu i odkazů. |
-| `prefers-contrast: more` | Černá a bílá, silnější okraje a podtržené odkazy usnadňují rozlišení textu a prvků v obou barevných schématech. |
-| `prefers-reduced-motion: reduce` | Vypne animace karet, přechod odkazů a plynulé posouvání, aby se stránka zbytečně nehýbala. |
-| `prefers-reduced-transparency: reduce` | Karty dostanou plnou barvu a rozostření i přechod v pozadí se vypnou, aby pozadí zůstalo jednolité. |
-| `forced-colors: active` | Systémové barvy určují text, odkazy, okraje a fokus, aby byly prvky vidět v uživatelově paletě. |
+| `min-width` | Navigace a sloupce se přizpůsobí šířce okna. |
+| `prefers-color-scheme: dark` | Tmavá paleta sleduje nastavení systému. |
+| `prefers-contrast: more` | Vyšší kontrast a silnější okraje usnadňují čtení. |
+| `prefers-reduced-motion: reduce` | Vypíná animace, přechody a plynulé posouvání. |
+| `prefers-reduced-transparency: reduce` | Karty mají plné pozadí bez rozostření. |
+| `forced-colors: active` | Text, odkazy, okraje a fokus používají barvy systému. |
