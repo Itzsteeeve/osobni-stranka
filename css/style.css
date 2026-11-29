@@ -27,6 +27,12 @@ a {
   transition: text-underline-offset 150ms ease;
 }
 
+nav a,
+address a {
+  display: inline-block;
+  min-block-size: 1.5rem;
+}
+
 a:hover {
   text-underline-offset: 0.3em;
 }
@@ -46,13 +52,14 @@ a:hover {
 }
 
 .skip-link {
-  position: absolute;
-  inset-block-start: 0.5rem;
+  display: block;
+  width: fit-content;
   padding: 0.5rem;
   background: var(--background);
 }
 
 .skip-link:not(:focus) {
+  position: absolute;
   clip-path: inset(50%);
 }
 
